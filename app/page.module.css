@@ -1,0 +1,60 @@
+/* src/app/Home/page.module.css */
+.heroSection {
+  position: relative;
+  height: 100vh; /* Full viewport height */
+  display: flex;
+  align-items: center;
+  justify-content: left;
+  color: white;
+  overflow: hidden; /* Prevent content overflow */
+  font-family: 'Century Gothic', Arial, sans-serif; /* Consistent font from global.css */
+}
+
+.heroOverlay {
+  position: relative;
+  z-index: 10;
+  text-align: left;
+  max-width: 100%; /* Ensure text fits properly */
+  padding: 1.5rem; /* Adjust padding for smaller screens */
+  background: none; /* Remove unintended grey overlay */
+}
+
+.heroTitle {
+  font-size: 4rem; /* Large title */
+  font-weight: bold;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.heroSubtitle {
+  font-size: 1.5rem;
+  max-width: 100%;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .heroTitle {
+    font-size: 3rem; /* Slightly smaller title for tablets */
+  }
+
+  .heroSubtitle {
+    font-size: 1.3rem; /* Scale subtitle */
+  }
+}
+
+@media (max-width: 480px) {
+  .heroTitle {
+    font-size: 2rem; /* Smaller title for phones */
+    line-height: 1.1;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem; /* Scale subtitle down further */
+  }
+
+  .heroOverlay {
+    padding: 1rem; /* Reduce padding on very small screens */
+  }
+}
