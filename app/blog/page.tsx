@@ -5,6 +5,12 @@ import styles from './page.module.css';
 
 const projects = [
   {
+    id: 'blog20261206',
+    title: 'Key Economic Events: Week Of 6th December 2026',
+    image: '/blogs/blog-cover/20261206.png',
+    link: '/blogs/20261206.html',
+  },
+  {
     id: 'blog20261115',
     title: 'Key Economic Events: Week Of 15th November 2026',
     image: '/blogs/blog-cover/20261115.png',
