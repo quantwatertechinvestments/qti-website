@@ -1,24 +1,56 @@
 Date,Day,Time (IST),Cur.,Imp.,Event,Actual,Forecast,Previous,Notes
-14-Dec-26,Mon,12:00,IN,-,WPI Inflation (YoY) (Nov),-,11.95%,12.29%,
-14-Dec-26,Mon,16:00,IN,-,CPI (YoY) (Nov),-,6.30%,6.09%,
-15-Dec-26,Tue,14:30,IN,-,Trade Balance (Nov),-,-,-39.88B,
-15-Dec-26,Tue,19:00,US,-,PPI (MoM) (Nov),-,-0.20%,0.30%,
-16-Dec-26,Wed,All Day,ZA,1,Holiday - Day of Reconciliation,-,-,-,South Africa - Day of Reconciliation Holiday
-16-Dec-26,Wed,10:30,IN,-,S&P Global Manufacturing PMI (Dec),-,-,55.7,
-16-Dec-26,Wed,10:30,IN,-,S&P Global Services PMI (Dec),-,-,56,
-16-Dec-26,Wed,12:30,UK,-,CPI (YoY) (Nov),-,3.70%,3.60%,
-16-Dec-26,Wed,19:00,US,-,Retail Sales (MoM) (Nov),-,0.00%,0.20%,
-16-Dec-26,Wed,19:00,US,-,Core Retail Sales (MoM) (Nov),-,-0.10%,0.60%,
-16-Dec-26,Wed,20:15,US,-,S&P Global Manufacturing PMI (Dec),-,54,53.8,
-16-Dec-26,Wed,20:15,US,-,S&P Global Services PMI (Dec),-,54.4,53.8,
-16-Dec-26,Wed,21:00,US,-,Crude Oil Inventories,-,-,2.360M,
-17-Dec-26,Thu,15:30,EU,-,CPI (YoY) (Nov),-,3.70%,3.70%,
-17-Dec-26,Thu,17:30,UK,-,BoE Interest Rate Decision (Dec),-,4.25%,4.00%,
-17-Dec-26,Thu,18:45,EU,-,ECB Interest Rate Decision (Dec),-,2.90%,2.65%,
-17-Dec-26,Thu,18:45,EU,-,Deposit Facility Rate (Dec),-,2.75%,2.50%,
-17-Dec-26,Thu,19:00,US,-,Philadelphia Fed Manufacturing Index (Dec),-,11.8,6.3,
-17-Dec-26,Thu,19:00,US,-,Initial Jobless Claims,-,195K,193K,
-17-Dec-26,Thu,19:15,EU,-,ECB Press Conference,-,-,-,
-18-Dec-26,Fri,08:30,JP,-,BoJ Interest Rate Decision,-,1.50%,1.25%,
+22-Dec-26,Tue,12:30,UK,-,GDP (YoY) (Q3),-,1.90%,1.90%,-
+22-Dec-26,Tue,12:30,UK,-,GDP (QoQ) (Q3),-,0.70%,0.70%,-
+22-Dec-26,Tue,20:30,US,-,CB Consumer Confidence (Dec),-,-,103.3,-
+23-Dec-26,Wed,19:00,US,-,Core PCE Price Index (YoY) (Nov),-,-,3.30%,-
+23-Dec-26,Wed,19:00,US,-,Core PCE Price Index (MoM) (Nov),-,-,0.30%,-
+23-Dec-26,Wed,19:00,US,-,GDP (QoQ) (Q3),-,4.30%,4.30%,-
+23-Dec-26,Wed,19:00,US,-,Initial Jobless Claims,-,-,181K,-
+23-Dec-26,Wed,20:30,US,-,New Home Sales (Nov),-,-,701K,-
+23-Dec-26,Wed,21:00,US,-,Crude Oil Inventories,-,-,-2.074M,-
+24-Dec-26,Thu,19:00,US,-,Initial Jobless Claims,-,-,181K,-
+24-Dec-26,Thu,All Day,BR,Holiday,Brazil – Christmas Eve,-,-,-,Holiday
+24-Dec-26,Thu,All Day,FI,Holiday,Finland – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,All Day,DE,Holiday,Germany – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,All Day,GR,Holiday,Greece – Christmas Eve,-,-,-,Holiday
+24-Dec-26,Thu,All Day,IT,Holiday,Italy – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,All Day,PH,Holiday,Philippines – Christmas Day,-,-,-,Holiday
+24-Dec-26,Thu,All Day,SE,Holiday,Sweden – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,All Day,CH,Holiday,Switzerland – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,-,UK,Holiday,United Kingdom – Christmas,-,-,-,Early close at 12:30
+24-Dec-26,Thu,-,CA,Holiday,Canada – Christmas Eve,-,-,-,Early close at 13:00
+24-Dec-26,Thu,-,IE,Holiday,Ireland – Christmas,-,-,-,Early close at 13:00
+24-Dec-26,Thu,-,US,Holiday,United States – Christmas,-,-,-,Early close at 13:00
+24-Dec-26,Thu,-,BE,Holiday,Belgium – Christmas,-,-,-,Early close at 14:00
+24-Dec-26,Thu,-,ES,Holiday,Spain – Christmas,-,-,-,Early close at 14:00
+24-Dec-26,Thu,-,FR,Holiday,France – Christmas,-,-,-,Early close at 14:05
+24-Dec-26,Thu,-,PT,Holiday,Portugal – Christmas,-,-,-,Early close at 14:05
+24-Dec-26,Thu,-,AU,Holiday,Australia – Christmas,-,-,-,Early close at 14:10
+25-Dec-26,Fri,All Day,"AU, BE, BR, CA, FI, FR, DE, GR, HK, IN, IE, IT, MY, NZ, PH, PT, SG, ZA, KR, ES, SE, CH, UK, US",Holiday,Christmas (each country's market holiday),-,-,-,Holiday
+25-Dec-26,Fri,All Day,CA,Holiday,Canada – Christmas Eve,-,-,-,Holiday
 27-Jan-27,Wed,23:30,USD,,Fed Interest Rate Decision,,,4.25%,
-,,,,,,,,,
+23-Dec-26,Wed,19:00,US,-,GDP (QoQ) (Q3),-,4.30%,4.30%,-
+23-Dec-26,Wed,19:00,US,-,Initial Jobless Claims,-,-,181K,-
+23-Dec-26,Wed,20:30,US,-,New Home Sales (Nov),-,-,701K,-
+23-Dec-26,Wed,21:00,US,-,Crude Oil Inventories,-,-,-2.074M,-
+24-Dec-26,Thu,19:00,US,-,Initial Jobless Claims,-,-,181K,-
+24-Dec-26,Thu,All Day,BR,Holiday,Brazil – Christmas Eve,-,-,-,Holiday
+24-Dec-26,Thu,All Day,FI,Holiday,Finland – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,All Day,DE,Holiday,Germany – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,All Day,GR,Holiday,Greece – Christmas Eve,-,-,-,Holiday
+24-Dec-26,Thu,All Day,IT,Holiday,Italy – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,All Day,PH,Holiday,Philippines – Christmas Day,-,-,-,Holiday
+24-Dec-26,Thu,All Day,SE,Holiday,Sweden – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,All Day,CH,Holiday,Switzerland – Christmas,-,-,-,Holiday
+24-Dec-26,Thu,-,UK,Holiday,United Kingdom – Christmas,-,-,-,Early close at 12:30
+24-Dec-26,Thu,-,CA,Holiday,Canada – Christmas Eve,-,-,-,Early close at 13:00
+24-Dec-26,Thu,-,IE,Holiday,Ireland – Christmas,-,-,-,Early close at 13:00
+24-Dec-26,Thu,-,US,Holiday,United States – Christmas,-,-,-,Early close at 13:00
+24-Dec-26,Thu,-,BE,Holiday,Belgium – Christmas,-,-,-,Early close at 14:00
+24-Dec-26,Thu,-,ES,Holiday,Spain – Christmas,-,-,-,Early close at 14:00
+24-Dec-26,Thu,-,FR,Holiday,France – Christmas,-,-,-,Early close at 14:05
+24-Dec-26,Thu,-,PT,Holiday,Portugal – Christmas,-,-,-,Early close at 14:05
+24-Dec-26,Thu,-,AU,Holiday,Australia – Christmas,-,-,-,Early close at 14:10
+25-Dec-26,Fri,All Day,"AU, BE, BR, CA, FI, FR, DE, GR, HK, IN, IE, IT, MY, NZ, PH, PT, SG, ZA, KR, ES, SE, CH, UK, US",Holiday,Christmas (each country's market holiday),-,-,-,Holiday
+25-Dec-26,Fri,All Day,CA,Holiday,Canada – Christmas Eve,-,-,-,Holiday
+27-Jan-27,Wed,23:30,USD,,Fed Interest Rate Decision,,,4.25%,
