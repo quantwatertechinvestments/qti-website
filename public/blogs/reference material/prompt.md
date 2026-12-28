@@ -32,3 +32,5 @@ IMPORTANT: After creating the blog HTML file, you MUST also:
 2. Commit these files with an appropriate message
 3. Push to the remote repository
 This is critical - these binary files are NOT automatically tracked by git and must be explicitly added every week.
+
+IMPORTANT: Do not include a calendar-source or methodology footer explaining that events, dates, times, readings, forecasts, or holiday notes are reproduced from the supplied calendar. Do not add a footer explaining time zones, missing-forecast links, blank importance ratings, or holiday Wikipedia links. This applies even if a previous blog contains such a footer. Keep Bloomberg links within non-holiday event cards when forecasts are unavailable, and Wikipedia links within holiday cards. Keep the research-report update notice when the PDF is not available.
